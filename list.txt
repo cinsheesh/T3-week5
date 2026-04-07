@@ -1,0 +1,5 @@
+list barang:
+1. makeup
+2. skincare
+3. bengbeng
+4. bengbeng lagi
